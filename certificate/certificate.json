@@ -1,0 +1,14 @@
+{
+  "certificate_id": "e6447a6cb055",
+  "url": "https://www.hackerrank.com/certificates/e6447a6cb055",
+  "issuer": "HackerRank",
+  "title": "Python (Basic) Certificate",
+  "skill": "python_basic",
+  "holder": "Youssef Ahmed",
+  "status": "earned",
+  "status_raw": "test_passed",
+  "score": 100,
+  "completed_at": "2026-12-29",
+  "completed_at_raw": "2026-12-29T19:40:16.078Z",
+  "source": "the certificate page itself, read on 29 December 2026: status test_passed, score 100, completed_at 2026-12-29T19:40:16.078Z in the page's own JSON. The page's status value for this skill is test_passed rather than earned, which means the test was passed; earned above is that reading, and status_raw keeps the page's own word. Only the date is recorded, because the page's timestamp ran ahead of this machine's clock."
+}
