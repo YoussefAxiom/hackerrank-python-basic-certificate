@@ -1,0 +1,3 @@
+العنوان: Python utility functions with a unittest suite
+الوصف: Six documented functions covering strings, lists and dictionaries, each covered by unit tests that run with one command.
+المهارات: Python, Unit Testing, Problem Solving

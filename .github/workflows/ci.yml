@@ -23,3 +23,5 @@ jobs:
         run: |
           python3 run_exercises.py
           python3 -m unittest -v
+      - name: Practice package tests
+        run: python3 -m unittest discover -s practice -v
